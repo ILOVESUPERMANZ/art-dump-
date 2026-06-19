@@ -26,3 +26,6 @@ NOTE; DRAWN IN MY PC WITH A MOUSE SO IT LOOSK - A BIT WONYKL GHUYS IGNORE IT THI
 
 <img width="746" height="682" alt="Screenshot 2026-06-01 163116" src="https://github.com/user-attachments/assets/0ea692ed-ba19-4a98-b586-dd356041036f" />
 
+silly guy and sueprman awhhh look at them they sooo cute aawhhh so precious <33
+
+-
