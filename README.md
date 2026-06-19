@@ -13,3 +13,16 @@ NOTE; BILLY BATSON SKTECHES I MADE MONTHS AGO!!!
 NOTE; SAINT WALKER!!!1 Was supposed to draw him in some kind of redesign 
 
 <img width="459" height="918" alt="Screenshot_2026-02-24-22-35-14-170_jp ne ibis ibispaintx app" src="https://github.com/user-attachments/assets/23634334-d125-4078-aa7f-261405efb062" />
+-
+
+NOTE; Golden glider shees sooo prettyy right guys>>.?? *evruone says yes!!*
+
+<img width="459" height="918" alt="Screenshot_2026-04-30-01-33-35-814_jp ne ibis ibispaintx app" src="https://github.com/user-attachments/assets/3836cdbc-b827-4980-ad47-a519a8f60865" />
+-
+
+NOTE; DRAWN IN MY PC WITH A MOUSE SO IT LOOSK - A BIT WONYKL GHUYS IGNORE IT THIS MOUSE IS BROKEN TOO OKAY ITS HELL DRAWING W IT
+
+<img width="487" height="226" alt="Screenshot 2026-06-01 160955" src="https://github.com/user-attachments/assets/014f5bc0-c14f-40a6-8c62-aa7996f1fdfa" />
+
+<img width="746" height="682" alt="Screenshot 2026-06-01 163116" src="https://github.com/user-attachments/assets/0ea692ed-ba19-4a98-b586-dd356041036f" />
+
