@@ -29,3 +29,7 @@ NOTE; DRAWN IN MY PC WITH A MOUSE SO IT LOOSK - A BIT WONYKL GHUYS IGNORE IT THI
 silly guy and sueprman awhhh look at them they sooo cute aawhhh so precious <33
 
 -
+
+<img width="919" height="919" alt="Untitled304_20260801215825" src="https://github.com/user-attachments/assets/b11d769f-69c3-4090-8027-ca1d61e01496" />
+
+bunny!!
