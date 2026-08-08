@@ -33,3 +33,8 @@ silly guy and sueprman awhhh look at them they sooo cute aawhhh so precious <33
 <img width="919" height="919" alt="Untitled304_20260801215825" src="https://github.com/user-attachments/assets/b11d769f-69c3-4090-8027-ca1d61e01496" />
 
 bunny!!
+-
+
+NOTE; this sketch was made as a fanart for someone!! this is jst a sketch though, this will be coloured and rendered soon!!
+
+<img width="1080" height="2400" alt="jkentfanart" src="https://github.com/user-attachments/assets/3b9ef12a-400a-4f17-bae4-698d49b44e6a" />
