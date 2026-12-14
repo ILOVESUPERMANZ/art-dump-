@@ -38,3 +38,8 @@ bunny!!
 NOTE; this sketch was made as a fanart for someone!! this is jst a sketch though, this will be coloured and rendered soon!!
 
 <img width="1080" height="2400" alt="jkentfanart" src="https://github.com/user-attachments/assets/3b9ef12a-400a-4f17-bae4-698d49b44e6a" />
+
+-
+NOTE; this will be used in my github soon after i finish this alongside with my other drawings thats also going to be used for my github and strawpage
+<img width="1536" height="1086" alt="kon-el sketch" src="https://github.com/user-attachments/assets/b58f99d6-a1e4-4657-9f08-22e6499af3ef" />
+
